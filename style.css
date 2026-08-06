@@ -220,6 +220,7 @@ main { display: block; }
 .card p { color: var(--muted); font-size: 0.98rem; margin-top: 0.6rem; flex: 1; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; margin: 1.1rem 0; }
 .tags li { font-size: 0.78rem; color: var(--faint); border: 1px solid var(--border); border-radius: 6px; padding: 0.2rem 0.55rem; }
+.card__links { display: flex; flex-wrap: wrap; gap: 1.1rem; }
 .card__links a { color: var(--accent-2); font-weight: 600; font-size: 0.92rem; transition: opacity 200ms var(--ease); }
 .card__links a:hover { opacity: 0.75; }
 
